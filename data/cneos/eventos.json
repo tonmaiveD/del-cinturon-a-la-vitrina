@@ -1,7 +1,7 @@
 {
  "fuente": "cneos-fireball-api",
  "url": "https://ssd-api.jpl.nasa.gov/fireball.api?vel-comp=true",
- "consultado": "2026-12-02T04:49:45Z",
+ "consultado": "2026-12-04T16:13:45Z",
  "respuesta": {
   "signature": {
    "source": "NASA/JPL Fireball Data API",
